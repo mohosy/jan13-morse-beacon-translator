@@ -1,0 +1,65 @@
+:root {
+  --bg: #0e1118;
+  --panel: #171d29;
+  --ink: #ecf3ff;
+  --muted: #9fb0cc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Figtree", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 15% 12%, #233565, transparent 38%), radial-gradient(circle at 84% 88%, #10576d, transparent 36%), var(--bg);
+}
+.app {
+  width: min(980px, 95vw);
+  border: 1px solid #344c79;
+  border-radius: 15px;
+  padding: 1rem;
+  background: rgba(17, 24, 41, 0.86);
+}
+.tag { margin: 0; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+h1 { margin: 0.2rem 0 0.45rem; }
+header p:last-child { margin: 0; color: var(--muted); }
+.controls { margin-top: 0.9rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+label, button {
+  border: 1px solid #3f5a8e;
+  background: #152243;
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.45rem 0.68rem;
+}
+label { display: inline-flex; gap: 0.5rem; align-items: center; }
+button { cursor: pointer; }
+.grid {
+  margin-top: 0.9rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+label textarea {
+  margin-top: 0.35rem;
+  width: 100%;
+  border: 1px solid #3f5787;
+  background: #101a36;
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.56rem;
+  font: inherit;
+}
+.beacon {
+  margin-top: 1rem;
+  width: 100%;
+  height: 86px;
+  border-radius: 10px;
+  border: 1px solid #385180;
+  background: #0a1022;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.45);
+}
+.beacon.on {
+  background: radial-gradient(circle at 50% 50%, #e6fbff 0%, #98e9ff 44%, #2b7ddb 100%);
+}
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }

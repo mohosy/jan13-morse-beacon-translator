@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morse Beacon Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">January 13, 2025</p>
+      <h1>Morse Beacon Translator</h1>
+      <p>Convert text and Morse code in both directions and flash the output as a beacon.</p>
+    </header>
+
+    <section class="controls">
+      <label>
+        Mode
+        <select id="mode">
+          <option value="textToMorse">Text -> Morse</option>
+          <option value="morseToText">Morse -> Text</option>
+        </select>
+      </label>
+      <button id="translate">Translate</button>
+      <button id="flash">Flash Beacon</button>
+      <button id="stop">Stop</button>
+    </section>
+
+    <section class="grid">
+      <label>
+        Input
+        <textarea id="input" rows="8" placeholder="Type text or Morse code"></textarea>
+      </label>
+      <label>
+        Output
+        <textarea id="output" rows="8" readonly></textarea>
+      </label>
+    </section>
+
+    <div id="beacon" class="beacon" aria-label="morse beacon"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
